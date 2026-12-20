@@ -3,6 +3,41 @@ import type { CodeCheck, VerificationResult } from "@/lib/types";
 
 const UUID_V4_REGEX = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
+function stripSpan(input: string, openToken: string, closeToken: string): string {
+  let out = "";
+  let pos = 0;
+  while (pos < input.length) {
+    const start = input.indexOf(openToken, pos);
+    if (start === -1) {
+      out += input.slice(pos);
+      break;
+    }
+    out += input.slice(pos, start);
+    const end = input.indexOf(closeToken, start + openToken.length);
+    if (end === -1) {
+      // Unclosed token: drop the remainder so partial comment/PI markers never leak through.
+      break;
+    }
+    pos = end + closeToken.length;
+  }
+  return out;
+}
+
+function stripXmlPrologAndComments(xml: string): string {
+  let out = xml;
+  let prev = "";
+  // Loop until fixed point using linear indexOf scanning (no regex backtracking or leftover tokens).
+  let guard = 0;
+  while (out !== prev && guard < 10) {
+    guard++;
+    prev = out;
+    out = stripSpan(out, "<?xml", "?>");
+    out = stripSpan(out, "<?XML", "?>");
+    out = stripSpan(out, "<!--", "-->");
+  }
+  return out.trim();
+}
+
 function isWellFormedXml(xml: string): { valid: boolean; reason: string } {
   if (xml.length > 50_000) {
     return { valid: false, reason: "XML input exceeds 50,000-character safety limit." };
@@ -10,10 +45,10 @@ function isWellFormedXml(xml: string): { valid: boolean; reason: string } {
   if (/<!(?:DOCTYPE|ENTITY)/i.test(xml)) {
     return { valid: false, reason: "DOCTYPE/ENTITY declarations are disallowed for safety." };
   }
-  const cleaned = xml
-    .replace(/<\?xml[\s\S]*?\?>/gi, "")
-    .replace(/<!--[\s\S]*?-->/g, "")
-    .trim();
+  const cleaned = stripXmlPrologAndComments(xml);
+  if (cleaned.includes("<!--") || cleaned.includes("-->") || /<\?xml/i.test(cleaned)) {
+    return { valid: false, reason: "Malformed XML comment or processing instruction." };
+  }
   if (!cleaned) return { valid: false, reason: "Empty XML document." };
   const tagRegex = /<\/?([a-zA-Z_][\w:.-]*)(?:\s[^<>]*?)?\/?>/g;
   const stack: string[] = [];

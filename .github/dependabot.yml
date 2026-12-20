@@ -6,6 +6,10 @@ updates:
       interval: "weekly"
       day: "monday"
     open-pull-requests-limit: 10
+    ignore:
+      # Hold TypeScript on 5.x/6.x until typescript-eslint / eslint-config-next support TS 7.x
+      - dependency-name: "typescript"
+        versions: [">=7.0.0"]
     groups:
       security-patches:
         applies-to: security-updates
