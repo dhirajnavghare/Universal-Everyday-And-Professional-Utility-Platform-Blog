@@ -1,0 +1,39 @@
+# Default owner for everything in the repository
+* @dhirajnavghare
+
+# Auth, security, database, AI, and API endpoints
+/src/lib/auth/ @dhirajnavghare
+/src/lib/security.ts @dhirajnavghare
+/src/lib/api-error.ts @dhirajnavghare
+/src/lib/env.ts @dhirajnavghare
+/src/lib/ai/ @dhirajnavghare
+/src/lib/jobs/ @dhirajnavghare
+/src/db/ @dhirajnavghare
+/drizzle/ @dhirajnavghare
+/src/app/api/ @dhirajnavghare
+/src/instrumentation.ts @dhirajnavghare
+/next.config.ts @dhirajnavghare
+
+# Verified tool catalogue, mapping, and editorial content
+/data/ @dhirajnavghare
+/src/lib/content/ @dhirajnavghare
+/src/lib/quality/ @dhirajnavghare
+/src/lib/verification/ @dhirajnavghare
+/src/lib/seed-data/ @dhirajnavghare
+
+# Legal policies, licensing, and editorial compliance
+/src/app/privacy/ @dhirajnavghare
+/src/app/terms/ @dhirajnavghare
+/src/app/disclaimer/ @dhirajnavghare
+/src/app/editorial-policy/ @dhirajnavghare
+/LICENSE @dhirajnavghare
+/SECURITY_POLICY.md @dhirajnavghare
+
+# Dependencies, CI/CD, runtime, and environment configuration
+/package.json @dhirajnavghare
+/package-lock.json @dhirajnavghare
+/.github/ @dhirajnavghare
+/.gitleaks.toml @dhirajnavghare
+/.nvmrc @dhirajnavghare
+/.env.example @dhirajnavghare
+/.env.production.example @dhirajnavghare
