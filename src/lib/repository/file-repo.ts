@@ -127,13 +127,50 @@ export class FileBlogRepository implements BlogRepository {
   private readonly filePath: string;
   private writeChain: Promise<unknown> = Promise.resolve();
   private cache: { mtimeMs: number; size: number; db: FileDbShape } | null = null;
+  private batchDepth = 0;
+  private batchDirty = false;
+  private batchDb: FileDbShape | null = null;
 
   constructor(dataDir?: string) {
     this.dir = dataDir || path.resolve(process.cwd(), process.env.LOCAL_DATA_DIR || ".local-data");
     this.filePath = path.join(this.dir, "dhiraj-blog-db.json");
   }
 
+  /**
+   * Batches multiple mutations (e.g. initial seeding) into a single atomic disk write.
+   * Discards in-memory dirty state if the callback throws so partial writes never persist.
+   */
+  async withBatch<T>(fn: () => Promise<T>): Promise<T> {
+    if (this.batchDepth === 0) {
+      this.batchDb = await this.readDb();
+      this.batchDirty = false;
+    }
+    this.batchDepth++;
+    try {
+      const result = await fn();
+      if (this.batchDepth === 1 && this.batchDirty && this.batchDb) {
+        const snapshot = this.batchDb;
+        await this.runExclusive(() => this.flushToDisk(snapshot));
+      }
+      return result;
+    } catch (err) {
+      if (this.batchDepth === 1) {
+        this.cache = null;
+      }
+      throw err;
+    } finally {
+      this.batchDepth--;
+      if (this.batchDepth === 0) {
+        this.batchDb = null;
+        this.batchDirty = false;
+      }
+    }
+  }
+
   private async readDb(): Promise<FileDbShape> {
+    if (this.batchDepth > 0 && this.batchDb) {
+      return this.batchDb;
+    }
     try {
       const stat = await fs.stat(this.filePath);
       if (this.cache && this.cache.mtimeMs === stat.mtimeMs && this.cache.size === stat.size) {
@@ -153,7 +190,7 @@ export class FileBlogRepository implements BlogRepository {
     }
   }
 
-  private async writeDb(db: FileDbShape): Promise<void> {
+  private async flushToDisk(db: FileDbShape): Promise<void> {
     await fs.mkdir(this.dir, { recursive: true, mode: 0o700 });
     const nonce = crypto.randomBytes(8).toString("hex");
     const tmp = `${this.filePath}.${process.pid}.${nonce}.tmp`;
@@ -167,6 +204,15 @@ export class FileBlogRepository implements BlogRepository {
       await fs.unlink(tmp).catch(() => undefined);
       throw err;
     }
+  }
+
+  private async writeDb(db: FileDbShape): Promise<void> {
+    if (this.batchDepth > 0) {
+      this.batchDb = db;
+      this.batchDirty = true;
+      return;
+    }
+    await this.flushToDisk(db);
   }
 
   private runExclusive<T>(fn: () => Promise<T>): Promise<T> {

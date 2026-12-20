@@ -18,6 +18,25 @@ export async function runSeed(
   topicsDiscovered: number;
   assetsSeeded: number;
 }> {
+  const batchable = repo as BlogRepository & {
+    withBatch?: <T>(fn: () => Promise<T>) => Promise<T>;
+  };
+  if (typeof batchable.withBatch === "function") {
+    return batchable.withBatch(() => runSeedInternal(repo, options));
+  }
+  return runSeedInternal(repo, options);
+}
+
+async function runSeedInternal(
+  repo: BlogRepository,
+  options?: { silent?: boolean }
+): Promise<{
+  categoriesSeeded: number;
+  toolsSeeded: number;
+  guidesSeeded: number;
+  topicsDiscovered: number;
+  assetsSeeded: number;
+}> {
   const log = (msg: string) => {
     if (!options?.silent) console.log(msg);
   };
