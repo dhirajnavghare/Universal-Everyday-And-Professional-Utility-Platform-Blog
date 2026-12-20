@@ -1,0 +1,2728 @@
+{
+  "source": "dhiraj.app-verified-reference-registry",
+  "sourceCommit": "7544556",
+  "baseUrl": "https://dhiraj.app",
+  "verifiedAt": "2026-12-20T10:10:45.187Z",
+  "categories": [
+    {
+      "slug": "everyday",
+      "name": "Everyday Calculators & Utilities",
+      "shortName": "Everyday",
+      "description": "Age, dates, percentages, discounts, interest math, unit conversions, clocks, timers, and number tools for daily life.",
+      "url": "https://dhiraj.app/categories/everyday"
+    },
+    {
+      "slug": "productivity",
+      "name": "Employee & Office Productivity",
+      "shortName": "Office & Work",
+      "description": "Working days, timesheets, overtime, leave balance, salary increments, planners, meeting templates, and Pomodoro timer.",
+      "url": "https://dhiraj.app/categories/productivity"
+    },
+    {
+      "slug": "developer",
+      "name": "IT & Developer Utilities",
+      "shortName": "Developer",
+      "description": "JSON/XML/YAML/HTML/CSS/JS/SQL formatters, Base64, UUID, hashes, regex, cron builder, diff, color picker, and QR tools.",
+      "url": "https://dhiraj.app/categories/developer"
+    },
+    {
+      "slug": "education",
+      "name": "Teachers & Education",
+      "shortName": "Education",
+      "description": "Marks, grades, GPA/CGPA with configurable scales, study timetables, and a scientific calculator.",
+      "url": "https://dhiraj.app/categories/education"
+    },
+    {
+      "slug": "finance",
+      "name": "Finance & Household",
+      "shortName": "Finance",
+      "description": "Monthly budgets, expense splitting, profit margin, markup, break-even, electricity, and fuel estimators.",
+      "url": "https://dhiraj.app/categories/finance"
+    },
+    {
+      "slug": "documents",
+      "name": "Document & File Utilities",
+      "shortName": "Files & PDF",
+      "description": "Merge, split, compress, rotate, extract PDFs, convert images to/from PDF, resize, crop, compress images, and clean text locally.",
+      "url": "https://dhiraj.app/categories/documents"
+    },
+    {
+      "slug": "writing",
+      "name": "Writing & Communication",
+      "shortName": "Writing",
+      "description": "Interactive, live-filled templates for emails, leave requests, meeting agendas, cover letters, bios, lesson plans, and exam headers.",
+      "url": "https://dhiraj.app/categories/writing"
+    },
+    {
+      "slug": "lifestyle",
+      "name": "Personal & Lifestyle",
+      "shortName": "Lifestyle",
+      "description": "Reusable interactive checklists with starter templates for packing, shopping, home maintenance, goals, and event planning.",
+      "url": "https://dhiraj.app/categories/lifestyle"
+    },
+    {
+      "slug": "business",
+      "name": "Small Business & Freelancers",
+      "shortName": "Business",
+      "description": "Hourly rates, itemized project & budget estimators, and invoice payment due date calculators.",
+      "url": "https://dhiraj.app/categories/business"
+    }
+  ],
+  "tools": [
+    {
+      "slug": "hourly-rate-calculator",
+      "name": "Hourly Rate Calculator",
+      "url": "https://dhiraj.app/tools/hourly-rate-calculator",
+      "categorySlug": "business",
+      "secondaryCategories": [],
+      "shortDescription": "Estimate freelance hourly, daily, and monthly billing targets from desired income and billable hours.",
+      "keywords": [
+        "freelance rate",
+        "consulting rate",
+        "what should i charge"
+      ],
+      "relatedSlugs": [
+        "freelance-project-estimator",
+        "salary-comparison-calculator",
+        "timesheet-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "freelance-project-estimator",
+      "name": "Project & Budget Estimator",
+      "url": "https://dhiraj.app/tools/freelance-project-estimator",
+      "categorySlug": "business",
+      "secondaryCategories": [
+        "finance",
+        "lifestyle"
+      ],
+      "shortDescription": "Build itemized estimates for freelance projects, home renovations, or travel budgets with optional contingency buffer %.",
+      "keywords": [
+        "project quote",
+        "scope estimate",
+        "freelance bid",
+        "home renovation estimator",
+        "travel budget calculator"
+      ],
+      "relatedSlugs": [
+        "hourly-rate-calculator",
+        "payment-due-date-calculator",
+        "profit-margin-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": true,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "payment-due-date-calculator",
+      "name": "Payment Due Date Calculator",
+      "url": "https://dhiraj.app/tools/payment-due-date-calculator",
+      "categorySlug": "business",
+      "secondaryCategories": [],
+      "shortDescription": "Compute invoice due dates quickly for Net 7, 15, 30, 45, 60, or custom payment terms.",
+      "keywords": [
+        "net 30",
+        "invoice due date",
+        "payment terms"
+      ],
+      "relatedSlugs": [
+        "working-days-calculator",
+        "freelance-project-estimator",
+        "date-add-subtract-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "json-formatter",
+      "name": "JSON Formatter & Validator",
+      "url": "https://dhiraj.app/tools/json-formatter",
+      "categorySlug": "developer",
+      "secondaryCategories": [],
+      "shortDescription": "Format, minify, and validate JSON locally with exact syntax error messages.",
+      "keywords": [
+        "format json",
+        "json beautifier",
+        "json validator",
+        "minify json",
+        "pretty print json"
+      ],
+      "relatedSlugs": [
+        "yaml-formatter",
+        "csv-to-json-converter"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Processed 100% locally in your browser. Never sent to any server.",
+      "disclaimer": null,
+      "featured": true,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "xml-formatter",
+      "name": "XML Formatter & Validator",
+      "url": "https://dhiraj.app/tools/xml-formatter",
+      "categorySlug": "developer",
+      "secondaryCategories": [],
+      "shortDescription": "Beautify and check well-formedness of XML documents locally in your browser.",
+      "keywords": [
+        "format xml",
+        "xml validator",
+        "xml beautifier",
+        "pretty print xml"
+      ],
+      "relatedSlugs": [
+        "json-formatter",
+        "html-formatter",
+        "yaml-formatter"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "yaml-formatter",
+      "name": "YAML Formatter & Validator",
+      "url": "https://dhiraj.app/tools/yaml-formatter",
+      "categorySlug": "developer",
+      "secondaryCategories": [],
+      "shortDescription": "Validate and reformat YAML configuration files and convert to JSON locally.",
+      "keywords": [
+        "format yaml",
+        "yaml validator",
+        "yml check",
+        "yaml to json"
+      ],
+      "relatedSlugs": [
+        "json-formatter",
+        "xml-formatter",
+        "text-diff-tool"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "html-formatter",
+      "name": "HTML Formatter",
+      "url": "https://dhiraj.app/tools/html-formatter",
+      "categorySlug": "developer",
+      "secondaryCategories": [],
+      "shortDescription": "Indent and clean messy HTML markup locally with configurable spacing.",
+      "keywords": [
+        "format html",
+        "html beautifier",
+        "pretty html"
+      ],
+      "relatedSlugs": [
+        "css-formatter",
+        "javascript-formatter",
+        "xml-formatter"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "css-formatter",
+      "name": "CSS Formatter",
+      "url": "https://dhiraj.app/tools/css-formatter",
+      "categorySlug": "developer",
+      "secondaryCategories": [],
+      "shortDescription": "Beautify and neatly indent CSS stylesheets inside your browser.",
+      "keywords": [
+        "format css",
+        "css beautifier",
+        "pretty css"
+      ],
+      "relatedSlugs": [
+        "html-formatter",
+        "javascript-formatter",
+        "color-picker"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "javascript-formatter",
+      "name": "JavaScript Formatter",
+      "url": "https://dhiraj.app/tools/javascript-formatter",
+      "categorySlug": "developer",
+      "secondaryCategories": [],
+      "shortDescription": "Format and indent JavaScript snippets locally with zero code upload.",
+      "keywords": [
+        "format js",
+        "javascript beautifier",
+        "pretty javascript"
+      ],
+      "relatedSlugs": [
+        "json-formatter",
+        "html-formatter",
+        "css-formatter"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "sql-formatter",
+      "name": "SQL Formatter",
+      "url": "https://dhiraj.app/tools/sql-formatter",
+      "categorySlug": "developer",
+      "secondaryCategories": [],
+      "shortDescription": "Format complex SQL queries cleanly across Standard SQL, PostgreSQL, MySQL, and SQLite.",
+      "keywords": [
+        "format sql",
+        "sql beautifier",
+        "pretty sql",
+        "postgres",
+        "mysql"
+      ],
+      "relatedSlugs": [
+        "json-formatter",
+        "csv-to-json-converter",
+        "text-diff-tool"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "markdown-editor",
+      "name": "Markdown Editor & Preview",
+      "url": "https://dhiraj.app/tools/markdown-editor",
+      "categorySlug": "developer",
+      "secondaryCategories": [],
+      "shortDescription": "Write Markdown with live sanitized HTML preview, word count, and .md export.",
+      "keywords": [
+        "markdown preview",
+        "md editor",
+        "readme editor",
+        "gfm"
+      ],
+      "relatedSlugs": [
+        "html-formatter",
+        "word-counter",
+        "text-diff-tool"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "base64-encoder-decoder",
+      "name": "Base64 Encoder & Decoder",
+      "url": "https://dhiraj.app/tools/base64-encoder-decoder",
+      "categorySlug": "developer",
+      "secondaryCategories": [],
+      "shortDescription": "UTF-8 safe Base64 encoding and decoding right inside your browser.",
+      "keywords": [
+        "encode base64",
+        "decode base64",
+        "b64",
+        "base64 string"
+      ],
+      "relatedSlugs": [
+        "url-encoder-decoder",
+        "hash-generator",
+        "uuid-generator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "url-encoder-decoder",
+      "name": "URL Encoder & Decoder",
+      "url": "https://dhiraj.app/tools/url-encoder-decoder",
+      "categorySlug": "developer",
+      "secondaryCategories": [],
+      "shortDescription": "Percent-encode or decode URLs and query parameters accurately.",
+      "keywords": [
+        "urlencode",
+        "urldecode",
+        "percent encoding",
+        "query string"
+      ],
+      "relatedSlugs": [
+        "base64-encoder-decoder",
+        "regex-tester"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "uuid-generator",
+      "name": "UUID Generator",
+      "url": "https://dhiraj.app/tools/uuid-generator",
+      "categorySlug": "developer",
+      "secondaryCategories": [],
+      "shortDescription": "Generate cryptographically random UUID v4 values in bulk with uppercase/hyphen options.",
+      "keywords": [
+        "guid generator",
+        "uuid v4",
+        "random uuid",
+        "bulk uuid"
+      ],
+      "relatedSlugs": [
+        "hash-generator",
+        "unix-timestamp-converter",
+        "base64-encoder-decoder"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "hash-generator",
+      "name": "Hash Generator",
+      "url": "https://dhiraj.app/tools/hash-generator",
+      "categorySlug": "developer",
+      "secondaryCategories": [],
+      "shortDescription": "Compute SHA-1, SHA-256, SHA-384, and SHA-512 checksums locally via Web Crypto API.",
+      "keywords": [
+        "sha256",
+        "sha512",
+        "checksum",
+        "digest",
+        "crypto hash"
+      ],
+      "relatedSlugs": [
+        "base64-encoder-decoder",
+        "uuid-generator",
+        "url-encoder-decoder"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Hashes are computed locally using your browser's built-in Web Crypto API.",
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "regex-tester",
+      "name": "Regex Tester",
+      "url": "https://dhiraj.app/tools/regex-tester",
+      "categorySlug": "developer",
+      "secondaryCategories": [],
+      "shortDescription": "Test JavaScript regular expressions with live match highlights and capture groups.",
+      "keywords": [
+        "regular expression",
+        "regex match",
+        "test regex",
+        "capture groups"
+      ],
+      "relatedSlugs": [
+        "text-diff-tool",
+        "text-cleanup"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "cron-expression-builder",
+      "name": "Cron Expression Builder",
+      "url": "https://dhiraj.app/tools/cron-expression-builder",
+      "categorySlug": "developer",
+      "secondaryCategories": [],
+      "shortDescription": "Build and explain 5-field cron schedules in plain English with common presets.",
+      "keywords": [
+        "crontab",
+        "cron generator",
+        "schedule expression",
+        "cron explain"
+      ],
+      "relatedSlugs": [
+        "unix-timestamp-converter",
+        "timezone-converter",
+        "regex-tester"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "unix-timestamp-converter",
+      "name": "Unix Timestamp Converter",
+      "url": "https://dhiraj.app/tools/unix-timestamp-converter",
+      "categorySlug": "developer",
+      "secondaryCategories": [],
+      "shortDescription": "Convert Unix epoch seconds/milliseconds to human-readable UTC and local dates.",
+      "keywords": [
+        "epoch converter",
+        "timestamp to date",
+        "date to epoch",
+        "unix time"
+      ],
+      "relatedSlugs": [
+        "timezone-converter",
+        "cron-expression-builder",
+        "date-difference-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "color-picker",
+      "name": "Color Picker & Converter",
+      "url": "https://dhiraj.app/tools/color-picker",
+      "categorySlug": "developer",
+      "secondaryCategories": [],
+      "shortDescription": "Pick colors visually, inspect HEX/RGB/HSL values, and check WCAG text contrast ratio.",
+      "keywords": [
+        "hex picker",
+        "contrast checker",
+        "color palette",
+        "wcag contrast"
+      ],
+      "relatedSlugs": [
+        "css-formatter",
+        "qr-code-generator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "qr-code-generator",
+      "name": "QR Code Generator",
+      "url": "https://dhiraj.app/tools/qr-code-generator",
+      "categorySlug": "developer",
+      "secondaryCategories": [
+        "documents",
+        "business"
+      ],
+      "shortDescription": "Create downloadable PNG or SVG QR codes for URLs, text, Wi-Fi, or contact info locally.",
+      "keywords": [
+        "make qr code",
+        "qr generator",
+        "svg qr",
+        "png qr"
+      ],
+      "relatedSlugs": [
+        "url-encoder-decoder",
+        "color-picker",
+        "base64-encoder-decoder"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": true,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "csv-to-json-converter",
+      "name": "CSV ↔ JSON Converter",
+      "url": "https://dhiraj.app/tools/csv-to-json-converter",
+      "categorySlug": "developer",
+      "secondaryCategories": [
+        "documents"
+      ],
+      "shortDescription": "Parse CSV text or files into clean formatted JSON arrays inside your browser.",
+      "keywords": [
+        "convert csv to json",
+        "parse csv",
+        "spreadsheet to json"
+      ],
+      "relatedSlugs": [
+        "json-formatter",
+        "text-diff-tool"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "text-diff-tool",
+      "name": "Text Comparison / Diff Tool",
+      "url": "https://dhiraj.app/tools/text-diff-tool",
+      "categorySlug": "developer",
+      "secondaryCategories": [
+        "documents"
+      ],
+      "shortDescription": "Compare two blocks of text or code line-by-line to highlight additions and removals.",
+      "keywords": [
+        "compare text",
+        "diff checker",
+        "code diff",
+        "find differences"
+      ],
+      "relatedSlugs": [
+        "duplicate-line-remover",
+        "text-cleanup",
+        "json-formatter"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "pdf-merge",
+      "name": "PDF Merge",
+      "url": "https://dhiraj.app/tools/pdf-merge",
+      "categorySlug": "documents",
+      "secondaryCategories": [],
+      "shortDescription": "Combine multiple PDF files into one document locally in your browser without uploading.",
+      "keywords": [
+        "merge pdf",
+        "combine pdf",
+        "join pdf",
+        "pdf binder"
+      ],
+      "relatedSlugs": [
+        "pdf-split",
+        "pdf-page-extractor",
+        "image-to-pdf"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Files are processed locally on your device using pdf-lib. Our tool code does not upload files. Always keep a backup copy of your original files.",
+      "disclaimer": null,
+      "featured": true,
+      "printable": false,
+      "badge": "Local Browser",
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "pdf-split",
+      "name": "PDF Split",
+      "url": "https://dhiraj.app/tools/pdf-split",
+      "categorySlug": "documents",
+      "secondaryCategories": [],
+      "shortDescription": "Split a PDF into individual page files or custom page ranges right in your browser.",
+      "keywords": [
+        "split pdf",
+        "separate pdf pages",
+        "cut pdf"
+      ],
+      "relatedSlugs": [
+        "pdf-merge",
+        "pdf-page-extractor",
+        "pdf-rotator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Processed locally in your browser using pdf-lib. Our tool code does not upload files. Always keep a backup copy of your original files.",
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": "Local Browser",
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "pdf-compressor",
+      "name": "PDF Compression",
+      "url": "https://dhiraj.app/tools/pdf-compressor",
+      "categorySlug": "documents",
+      "secondaryCategories": [],
+      "shortDescription": "Rewrite PDF object streams and optionally rasterize pages to reduce file size locally.",
+      "keywords": [
+        "compress pdf",
+        "reduce pdf size",
+        "shrink pdf",
+        "optimize pdf"
+      ],
+      "relatedSlugs": [
+        "image-compressor",
+        "pdf-merge",
+        "pdf-to-image"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Processed locally in your browser. Files are never uploaded.",
+      "disclaimer": "Lossless stream optimization works best on unoptimized PDFs. Optional raster compression reduces file size further for scanned PDFs but turns selectable text into images.",
+      "featured": false,
+      "printable": false,
+      "badge": "Local Browser",
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "pdf-page-extractor",
+      "name": "PDF Page Extraction",
+      "url": "https://dhiraj.app/tools/pdf-page-extractor",
+      "categorySlug": "documents",
+      "secondaryCategories": [],
+      "shortDescription": "Select specific page numbers or ranges (e.g., 1,3-5) and save them as a new PDF.",
+      "keywords": [
+        "extract pdf pages",
+        "remove pdf pages",
+        "keep pages"
+      ],
+      "relatedSlugs": [
+        "pdf-split",
+        "pdf-merge",
+        "pdf-rotator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Processed locally in your browser using pdf-lib. Our tool code does not upload files. Always keep a backup copy of your original files.",
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": "Local Browser",
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "pdf-rotator",
+      "name": "PDF Rotation",
+      "url": "https://dhiraj.app/tools/pdf-rotator",
+      "categorySlug": "documents",
+      "secondaryCategories": [],
+      "shortDescription": "Rotate all or selected PDF pages by 90°, 180°, or 270° and download the fixed file.",
+      "keywords": [
+        "rotate pdf",
+        "turn pdf page",
+        "fix upside down pdf"
+      ],
+      "relatedSlugs": [
+        "pdf-merge",
+        "pdf-page-extractor",
+        "pdf-split"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Processed locally in your browser using pdf-lib. Our tool code does not upload files. Always keep a backup copy of your original files.",
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": "Local Browser",
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "image-to-pdf",
+      "name": "Image to PDF",
+      "url": "https://dhiraj.app/tools/image-to-pdf",
+      "categorySlug": "documents",
+      "secondaryCategories": [],
+      "shortDescription": "Convert one or more JPG/PNG/WebP images into a single clean PDF document locally.",
+      "keywords": [
+        "jpg to pdf",
+        "png to pdf",
+        "photos to pdf",
+        "scan to pdf"
+      ],
+      "relatedSlugs": [
+        "pdf-to-image",
+        "pdf-merge",
+        "image-compressor"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Processed locally in your browser using pdf-lib. Our tool code does not upload files. Always keep a backup copy of your original files.",
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": "Local Browser",
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "pdf-to-image",
+      "name": "PDF to Image",
+      "url": "https://dhiraj.app/tools/pdf-to-image",
+      "categorySlug": "documents",
+      "secondaryCategories": [],
+      "shortDescription": "Convert PDF pages into PNG or JPEG images locally using PDF.js canvas rendering.",
+      "keywords": [
+        "convert pdf to images",
+        "pdf to jpg",
+        "pdf to png",
+        "render pdf"
+      ],
+      "relatedSlugs": [
+        "image-to-pdf",
+        "pdf-split",
+        "image-compressor"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Rendered locally in your browser using a self-hosted PDF.js worker.",
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": "Local Browser",
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "image-compressor",
+      "name": "Image Compression",
+      "url": "https://dhiraj.app/tools/image-compressor",
+      "categorySlug": "documents",
+      "secondaryCategories": [],
+      "shortDescription": "Shrink JPEG or WebP image file sizes with adjustable quality and instant size comparison.",
+      "keywords": [
+        "compress image",
+        "reduce jpg size",
+        "shrink photo",
+        "optimize webp"
+      ],
+      "relatedSlugs": [
+        "image-resizer",
+        "image-format-converter",
+        "image-to-pdf"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Processed locally using HTML5 Canvas. Your images are not uploaded by this tool. Keep backup copies of originals.",
+      "disclaimer": null,
+      "featured": true,
+      "printable": false,
+      "badge": "Local Browser",
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "image-resizer",
+      "name": "Image Resize",
+      "url": "https://dhiraj.app/tools/image-resizer",
+      "categorySlug": "documents",
+      "secondaryCategories": [],
+      "shortDescription": "Resize photos to exact pixel dimensions with optional aspect-ratio lock locally.",
+      "keywords": [
+        "resize photo",
+        "change image dimensions",
+        "scale image"
+      ],
+      "relatedSlugs": [
+        "image-compressor",
+        "image-cropper",
+        "image-format-converter"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Processed locally in your browser using pdf-lib. Our tool code does not upload files. Always keep a backup copy of your original files.",
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": "Local Browser",
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "image-cropper",
+      "name": "Image Crop",
+      "url": "https://dhiraj.app/tools/image-cropper",
+      "categorySlug": "documents",
+      "secondaryCategories": [],
+      "shortDescription": "Crop images by custom rectangle or presets (1:1, 16:9, 4:3, passport ratio) locally.",
+      "keywords": [
+        "crop photo",
+        "trim image",
+        "square crop"
+      ],
+      "relatedSlugs": [
+        "image-resizer",
+        "image-compressor",
+        "image-format-converter"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Processed locally in your browser using pdf-lib. Our tool code does not upload files. Always keep a backup copy of your original files.",
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": "Local Browser",
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "image-format-converter",
+      "name": "Image Format Conversion",
+      "url": "https://dhiraj.app/tools/image-format-converter",
+      "categorySlug": "documents",
+      "secondaryCategories": [],
+      "shortDescription": "Convert images between PNG, JPEG, and WebP locally with quality controls.",
+      "keywords": [
+        "png to jpg",
+        "webp to png",
+        "jpg to webp",
+        "convert image"
+      ],
+      "relatedSlugs": [
+        "image-compressor",
+        "image-resizer",
+        "image-to-pdf"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Processed locally in your browser using pdf-lib. Our tool code does not upload files. Always keep a backup copy of your original files.",
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": "Local Browser",
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "word-counter",
+      "name": "Word & Character Counter",
+      "url": "https://dhiraj.app/tools/word-counter",
+      "categorySlug": "documents",
+      "secondaryCategories": [
+        "writing"
+      ],
+      "shortDescription": "Count words, sentences, paragraphs, lines, reading time, and speaking time live.",
+      "keywords": [
+        "count words",
+        "essay word count",
+        "reading time"
+      ],
+      "relatedSlugs": [
+        "text-cleanup"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "duplicate-line-remover",
+      "name": "Duplicate Line Remover",
+      "url": "https://dhiraj.app/tools/duplicate-line-remover",
+      "categorySlug": "documents",
+      "secondaryCategories": [],
+      "shortDescription": "Remove duplicate lines from lists or logs with case-sensitivity and sorting options.",
+      "keywords": [
+        "deduplicate lines",
+        "unique lines",
+        "remove duplicates"
+      ],
+      "relatedSlugs": [
+        "text-cleanup",
+        "text-diff-tool",
+        "text-case-converter"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "text-cleanup",
+      "name": "Text Cleanup",
+      "url": "https://dhiraj.app/tools/text-cleanup",
+      "categorySlug": "documents",
+      "secondaryCategories": [],
+      "shortDescription": "Strip extra whitespace, blank lines, smart quotes, HTML tags, or line breaks in one click.",
+      "keywords": [
+        "clean text",
+        "remove extra spaces",
+        "strip blank lines",
+        "normalize text"
+      ],
+      "relatedSlugs": [
+        "duplicate-line-remover",
+        "text-case-converter"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "text-case-converter",
+      "name": "Text Case Converter",
+      "url": "https://dhiraj.app/tools/text-case-converter",
+      "categorySlug": "documents",
+      "secondaryCategories": [],
+      "shortDescription": "Convert text between UPPER, lower, Title, Sentence, camelCase, PascalCase, snake_case, and kebab-case.",
+      "keywords": [
+        "uppercase",
+        "lowercase",
+        "title case",
+        "camelcase",
+        "snake_case"
+      ],
+      "relatedSlugs": [
+        "text-cleanup",
+        "word-counter"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "marks-calculator",
+      "name": "Marks & Subject Average Calculator",
+      "url": "https://dhiraj.app/tools/marks-calculator",
+      "categorySlug": "education",
+      "secondaryCategories": [],
+      "shortDescription": "Total marks across subjects, calculate percentage, average, and pass/fail status.",
+      "keywords": [
+        "exam marks",
+        "total marks",
+        "score percentage",
+        "result calculator"
+      ],
+      "relatedSlugs": [
+        "percentage-calculator",
+        "grade-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "grade-calculator",
+      "name": "Grade & Grading Scale Calculator",
+      "url": "https://dhiraj.app/tools/grade-calculator",
+      "categorySlug": "education",
+      "secondaryCategories": [],
+      "shortDescription": "Convert scores to letter grades using customizable percentage thresholds.",
+      "keywords": [
+        "letter grade",
+        "grading scale",
+        "score to grade"
+      ],
+      "relatedSlugs": [
+        "gpa-calculator",
+        "marks-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "gpa-calculator",
+      "name": "GPA Calculator",
+      "url": "https://dhiraj.app/tools/gpa-calculator",
+      "categorySlug": "education",
+      "secondaryCategories": [],
+      "shortDescription": "Weighted GPA calculator with configurable credit weights and 4.0 or 10.0 scales.",
+      "keywords": [
+        "grade point average",
+        "semester gpa",
+        "weighted gpa",
+        "sgpa"
+      ],
+      "relatedSlugs": [
+        "cgpa-calculator",
+        "grade-calculator",
+        "marks-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "cgpa-calculator",
+      "name": "CGPA Calculator",
+      "url": "https://dhiraj.app/tools/cgpa-calculator",
+      "categorySlug": "education",
+      "secondaryCategories": [],
+      "shortDescription": "Combine semester GPAs and convert CGPA to percentage with an editable formula.",
+      "keywords": [
+        "cgpa to percentage",
+        "cumulative gpa",
+        "9.5 multiplier",
+        "university cgpa"
+      ],
+      "relatedSlugs": [
+        "gpa-calculator",
+        "marks-calculator",
+        "grade-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": "Institutions use different CGPA-to-percentage formulas (e.g., ×9.5, ×10, or custom offsets). Verify your university's official rule before submitting forms.",
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "study-timetable",
+      "name": "Study & Class Timetable",
+      "url": "https://dhiraj.app/tools/study-timetable",
+      "categorySlug": "education",
+      "secondaryCategories": [],
+      "shortDescription": "Build a personalized weekly study schedule saved locally and ready to print.",
+      "keywords": [
+        "study schedule",
+        "exam prep plan",
+        "revision timetable"
+      ],
+      "relatedSlugs": [
+        "countdown-calculator",
+        "pomodoro-timer"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Saved only in your browser's local storage.",
+      "disclaimer": null,
+      "featured": false,
+      "printable": true,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "scientific-calculator",
+      "name": "Scientific Calculator",
+      "url": "https://dhiraj.app/tools/scientific-calculator",
+      "categorySlug": "education",
+      "secondaryCategories": [
+        "everyday"
+      ],
+      "shortDescription": "Safe expression-based scientific calculator supporting trig (DEG/RAD), logs, roots, and powers.",
+      "keywords": [
+        "trig calculator",
+        "log calculator",
+        "sin cos tan",
+        "math calculator"
+      ],
+      "relatedSlugs": [
+        "percentage-calculator",
+        "marks-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "age-calculator",
+      "name": "Age & Birthday Calculator",
+      "url": "https://dhiraj.app/tools/age-calculator",
+      "categorySlug": "everyday",
+      "secondaryCategories": [
+        "lifestyle"
+      ],
+      "shortDescription": "Calculate exact age in years, months, days, weeks, and see your next birthday countdown.",
+      "keywords": [
+        "calculate my age",
+        "dob",
+        "date of birth",
+        "how old am i",
+        "exact age",
+        "birthday age"
+      ],
+      "relatedSlugs": [
+        "date-difference-calculator",
+        "date-add-subtract-calculator"
+      ],
+      "examples": [
+        "Born 1995-08-15: shows exact years, months, days, and total days lived."
+      ],
+      "instructions": [
+        "Select your date of birth.",
+        "Optionally change the 'Calculate as of' date.",
+        "View the breakdown and copy the summary."
+      ],
+      "faqs": [
+        {
+          "question": "Does the age calculator handle leap years?",
+          "answer": "Yes. February 29 birthdays and leap-year day counts are handled accurately using calendar dates."
+        }
+      ],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": true,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "date-difference-calculator",
+      "name": "Date Difference Calculator",
+      "url": "https://dhiraj.app/tools/date-difference-calculator",
+      "categorySlug": "everyday",
+      "secondaryCategories": [],
+      "shortDescription": "Find the exact duration between two calendar dates in years, months, weeks, days, and hours.",
+      "keywords": [
+        "days between dates",
+        "date diff",
+        "time between dates",
+        "duration between dates"
+      ],
+      "relatedSlugs": [
+        "working-days-calculator",
+        "date-add-subtract-calculator",
+        "age-calculator"
+      ],
+      "examples": [
+        "2025-01-01 to 2026-01-01 = 365 days (52.14 weeks)."
+      ],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "date-add-subtract-calculator",
+      "name": "Date Addition & Subtraction",
+      "url": "https://dhiraj.app/tools/date-add-subtract-calculator",
+      "categorySlug": "everyday",
+      "secondaryCategories": [],
+      "shortDescription": "Add or subtract years, months, weeks, or days from any starting date.",
+      "keywords": [
+        "add days to date",
+        "subtract days",
+        "future date",
+        "past date",
+        "date math"
+      ],
+      "relatedSlugs": [
+        "working-days-calculator",
+        "date-difference-calculator",
+        "payment-due-date-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "percentage-calculator",
+      "name": "Percentage Calculator",
+      "url": "https://dhiraj.app/tools/percentage-calculator",
+      "categorySlug": "everyday",
+      "secondaryCategories": [
+        "education"
+      ],
+      "shortDescription": "Find X% of Y, what percent X is of Y, percentage change, increase, and decrease instantly.",
+      "keywords": [
+        "percent",
+        "percentage change",
+        "percent increase",
+        "percent decrease",
+        "marks percent"
+      ],
+      "relatedSlugs": [
+        "discount-calculator",
+        "marks-calculator",
+        "ratio-proportion-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": true,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "Ratio & Proportion Calculator",
+      "url": "https://dhiraj.app/tools/ratio-proportion-calculator",
+      "categorySlug": "everyday",
+      "secondaryCategories": [],
+      "shortDescription": "Simplify ratios to lowest terms and solve missing values in proportions (A:B = C:D).",
+      "keywords": [
+        "ratio simplifier",
+        "proportion solver",
+        "aspect ratio",
+        "scale ratio"
+      ],
+      "relatedSlugs": [
+        "percentage-calculator",
+        "unit-price-comparison",
+        "scientific-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "discount-calculator",
+      "name": "Discount Calculator",
+      "url": "https://dhiraj.app/tools/discount-calculator",
+      "categorySlug": "everyday",
+      "secondaryCategories": [],
+      "shortDescription": "Calculate sale price, amount saved, and optional tax after applying a discount percentage.",
+      "keywords": [
+        "sale price",
+        "percent off",
+        "shopping discount",
+        "savings calculator"
+      ],
+      "relatedSlugs": [
+        "unit-price-comparison",
+        "percentage-calculator",
+        "simple-interest-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "simple-interest-calculator",
+      "name": "Simple Interest Calculator",
+      "url": "https://dhiraj.app/tools/simple-interest-calculator",
+      "categorySlug": "everyday",
+      "secondaryCategories": [
+        "finance"
+      ],
+      "shortDescription": "Compute simple interest and total maturity value for any principal, rate, and period.",
+      "keywords": [
+        "si calculator",
+        "simple interest formula",
+        "interest earned"
+      ],
+      "relatedSlugs": [
+        "compound-interest-calculator",
+        "percentage-calculator",
+        "discount-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "compound-interest-calculator",
+      "name": "Compound Interest Calculator",
+      "url": "https://dhiraj.app/tools/compound-interest-calculator",
+      "categorySlug": "everyday",
+      "secondaryCategories": [
+        "finance"
+      ],
+      "shortDescription": "Estimate compound growth with monthly, quarterly, half-yearly, or yearly compounding.",
+      "keywords": [
+        "ci calculator",
+        "compounding",
+        "effective annual rate",
+        "interest math"
+      ],
+      "relatedSlugs": [
+        "simple-interest-calculator",
+        "percentage-calculator",
+        "profit-margin-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "unit-price-comparison",
+      "name": "Unit Price Comparison",
+      "url": "https://dhiraj.app/tools/unit-price-comparison",
+      "categorySlug": "everyday",
+      "secondaryCategories": [],
+      "shortDescription": "Compare two or more products by price per gram, kilogram, millilitre, litre, or piece.",
+      "keywords": [
+        "best value",
+        "price per kg",
+        "grocery comparison",
+        "unit cost"
+      ],
+      "relatedSlugs": [
+        "discount-calculator",
+        "checklists",
+        "bill-splitter"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "bill-splitter",
+      "name": "Bill Splitter & Tip Calculator",
+      "url": "https://dhiraj.app/tools/bill-splitter",
+      "categorySlug": "everyday",
+      "secondaryCategories": [],
+      "shortDescription": "Split a restaurant or group bill evenly with optional tip and clear per-person amounts.",
+      "keywords": [
+        "split bill",
+        "share cost",
+        "per person bill",
+        "group expense"
+      ],
+      "relatedSlugs": [
+        "expense-splitter",
+        "percentage-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "time-duration-calculator",
+      "name": "Time Duration Calculator",
+      "url": "https://dhiraj.app/tools/time-duration-calculator",
+      "categorySlug": "everyday",
+      "secondaryCategories": [],
+      "shortDescription": "Calculate hours and minutes between start and end times, including overnight spans.",
+      "keywords": [
+        "hours between times",
+        "time diff",
+        "duration",
+        "elapsed time"
+      ],
+      "relatedSlugs": [
+        "working-hours-calculator",
+        "timesheet-calculator",
+        "countdown-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "countdown-calculator",
+      "name": "Countdown Calculator",
+      "url": "https://dhiraj.app/tools/countdown-calculator",
+      "categorySlug": "everyday",
+      "secondaryCategories": [],
+      "shortDescription": "Live countdown timer to any upcoming date and time down to the second.",
+      "keywords": [
+        "days until",
+        "event countdown",
+        "live timer"
+      ],
+      "relatedSlugs": [
+        "age-calculator",
+        "stopwatch"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "stopwatch",
+      "name": "Stopwatch",
+      "url": "https://dhiraj.app/tools/stopwatch",
+      "categorySlug": "everyday",
+      "secondaryCategories": [],
+      "shortDescription": "Precision browser stopwatch with start, pause, lap recording, and reset.",
+      "keywords": [
+        "online stopwatch",
+        "lap timer",
+        "chronometer"
+      ],
+      "relatedSlugs": [
+        "pomodoro-timer",
+        "countdown-calculator",
+        "time-duration-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "world-clock",
+      "name": "World Clock",
+      "url": "https://dhiraj.app/tools/world-clock",
+      "categorySlug": "everyday",
+      "secondaryCategories": [],
+      "shortDescription": "Live current time across major global cities and time zones.",
+      "keywords": [
+        "current time",
+        "global time",
+        "utc",
+        "ist",
+        "est",
+        "gmt",
+        "international clock"
+      ],
+      "relatedSlugs": [
+        "timezone-converter",
+        "meeting-timezone-planner",
+        "unix-timestamp-converter"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "timezone-converter",
+      "name": "Time-Zone Converter",
+      "url": "https://dhiraj.app/tools/timezone-converter",
+      "categorySlug": "everyday",
+      "secondaryCategories": [],
+      "shortDescription": "Convert any date and time accurately between global IANA time zones with DST awareness.",
+      "keywords": [
+        "convert timezone",
+        "ist to est",
+        "ist to pst",
+        "utc converter",
+        "dst"
+      ],
+      "relatedSlugs": [
+        "world-clock",
+        "meeting-timezone-planner",
+        "unix-timestamp-converter"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "unit-converter",
+      "name": "Unit Converter",
+      "url": "https://dhiraj.app/tools/unit-converter",
+      "categorySlug": "everyday",
+      "secondaryCategories": [
+        "education"
+      ],
+      "shortDescription": "Convert length, weight, temperature, volume, speed, digital storage, and cooking measurements in one tabbed tool.",
+      "keywords": [
+        "unit converter",
+        "length converter",
+        "weight converter",
+        "temperature converter",
+        "volume converter",
+        "speed converter",
+        "data storage",
+        "cooking measurements"
+      ],
+      "relatedSlugs": [],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "number-to-words-converter",
+      "name": "Number to Words Converter",
+      "url": "https://dhiraj.app/tools/number-to-words-converter",
+      "categorySlug": "everyday",
+      "secondaryCategories": [
+        "business"
+      ],
+      "shortDescription": "Spell out numbers in Indian (Lakhs/Crores) or International (Millions/Billions) wording.",
+      "keywords": [
+        "amount in words",
+        "cheque words",
+        "indian numbering",
+        "lakh crore words"
+      ],
+      "relatedSlugs": [
+        "roman-numeral-converter",
+        "percentage-calculator",
+        "unit-price-comparison"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "roman-numeral-converter",
+      "name": "Roman Numeral Converter",
+      "url": "https://dhiraj.app/tools/roman-numeral-converter",
+      "categorySlug": "everyday",
+      "secondaryCategories": [],
+      "shortDescription": "Convert integers (1–3999) to Roman numerals and validate Roman numerals back to numbers.",
+      "keywords": [
+        "to roman",
+        "roman to number",
+        "xiv",
+        "mcmlxxx"
+      ],
+      "relatedSlugs": [
+        "number-to-words-converter",
+        "scientific-calculator",
+        "percentage-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "monthly-budget-planner",
+      "name": "Monthly & Household Budget Planner",
+      "url": "https://dhiraj.app/tools/monthly-budget-planner",
+      "categorySlug": "finance",
+      "secondaryCategories": [],
+      "shortDescription": "Plan income vs. essential, discretionary, and savings categories with live balance totals.",
+      "keywords": [
+        "home budget",
+        "50 30 20 budget",
+        "income expense planner"
+      ],
+      "relatedSlugs": [
+        "expense-splitter",
+        "bill-splitter"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Budget items are stored locally in your browser.",
+      "disclaimer": null,
+      "featured": true,
+      "printable": true,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "expense-splitter",
+      "name": "Expense Splitter",
+      "url": "https://dhiraj.app/tools/expense-splitter",
+      "categorySlug": "finance",
+      "secondaryCategories": [],
+      "shortDescription": "Track who paid what on a group trip or shared flat and compute exact minimum settlements.",
+      "keywords": [
+        "split group expenses",
+        "trip settle up",
+        "roommate bills",
+        "who owes whom"
+      ],
+      "relatedSlugs": [
+        "bill-splitter",
+        "freelance-project-estimator",
+        "monthly-budget-planner"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "profit-margin-calculator",
+      "name": "Profit, Margin & Markup Calculator",
+      "url": "https://dhiraj.app/tools/profit-margin-calculator",
+      "categorySlug": "finance",
+      "secondaryCategories": [
+        "business"
+      ],
+      "shortDescription": "Calculate gross profit, profit margin %, and equivalent markup % from cost and selling price.",
+      "keywords": [
+        "gross margin",
+        "net margin",
+        "profit percent",
+        "cost vs revenue"
+      ],
+      "relatedSlugs": [
+        "break-even-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "break-even-calculator",
+      "name": "Break-Even Calculator",
+      "url": "https://dhiraj.app/tools/break-even-calculator",
+      "categorySlug": "finance",
+      "secondaryCategories": [
+        "business"
+      ],
+      "shortDescription": "Find how many units you need to sell to cover fixed and variable costs.",
+      "keywords": [
+        "break even point",
+        "contribution margin",
+        "startup cost recovery"
+      ],
+      "relatedSlugs": [
+        "profit-margin-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "electricity-bill-estimator",
+      "name": "Electricity Bill Estimator",
+      "url": "https://dhiraj.app/tools/electricity-bill-estimator",
+      "categorySlug": "finance",
+      "secondaryCategories": [],
+      "shortDescription": "Estimate monthly electricity consumption (kWh) and bill across household appliances.",
+      "keywords": [
+        "power bill",
+        "kwh calculator",
+        "ac electricity cost",
+        "appliance wattage"
+      ],
+      "relatedSlugs": [
+        "monthly-budget-planner",
+        "freelance-project-estimator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "fuel-cost-calculator",
+      "name": "Fuel Cost Calculator",
+      "url": "https://dhiraj.app/tools/fuel-cost-calculator",
+      "categorySlug": "finance",
+      "secondaryCategories": [
+        "lifestyle"
+      ],
+      "shortDescription": "Calculate fuel needed, total trip fuel cost, and cost per kilometre for any journey.",
+      "keywords": [
+        "petrol cost",
+        "diesel cost",
+        "trip fuel",
+        "mileage calculator"
+      ],
+      "relatedSlugs": [
+        "freelance-project-estimator",
+        "daily-planner",
+        "unit-converter"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "checklists",
+      "name": "Checklists & Goal Lists",
+      "url": "https://dhiraj.app/tools/checklists",
+      "categorySlug": "lifestyle",
+      "secondaryCategories": [
+        "productivity",
+        "education"
+      ],
+      "shortDescription": "Reusable interactive checklists with starter templates for packing, shopping, home maintenance, goals, assignments, and event planning.",
+      "keywords": [
+        "packing checklist",
+        "shopping list",
+        "grocery list",
+        "home maintenance checklist",
+        "goal planner",
+        "assignment checklist",
+        "date planner"
+      ],
+      "relatedSlugs": [
+        "daily-planner",
+        "countdown-calculator",
+        "monthly-budget-planner"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Saved locally in your browser (or synced if you optionally sign in).",
+      "disclaimer": null,
+      "featured": false,
+      "printable": true,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "working-days-calculator",
+      "name": "Working & Business Days Calculator",
+      "url": "https://dhiraj.app/tools/working-days-calculator",
+      "categorySlug": "productivity",
+      "secondaryCategories": [],
+      "shortDescription": "Count working days between two dates with custom weekends and holiday exclusions.",
+      "keywords": [
+        "calculate working days",
+        "weekdays count",
+        "office days",
+        "workdays"
+      ],
+      "relatedSlugs": [
+        "project-duration-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": true,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "working-hours-calculator",
+      "name": "Working Hours Calculator",
+      "url": "https://dhiraj.app/tools/working-hours-calculator",
+      "categorySlug": "productivity",
+      "secondaryCategories": [],
+      "shortDescription": "Calculate daily net working hours after deducting unpaid break duration.",
+      "keywords": [
+        "shift hours",
+        "work hours",
+        "break deduction",
+        "hours worked"
+      ],
+      "relatedSlugs": [
+        "timesheet-calculator",
+        "overtime-calculator",
+        "time-duration-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "timesheet-calculator",
+      "name": "Timesheet Calculator",
+      "url": "https://dhiraj.app/tools/timesheet-calculator",
+      "categorySlug": "productivity",
+      "secondaryCategories": [],
+      "shortDescription": "Total weekly hours across all days, calculate regular vs. overtime pay, and export CSV.",
+      "keywords": [
+        "weekly timesheet",
+        "hours log",
+        "payroll hours"
+      ],
+      "relatedSlugs": [
+        "working-hours-calculator",
+        "overtime-calculator",
+        "hourly-rate-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": true,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "overtime-calculator",
+      "name": "Overtime Calculator",
+      "url": "https://dhiraj.app/tools/overtime-calculator",
+      "categorySlug": "productivity",
+      "secondaryCategories": [],
+      "shortDescription": "Compute regular pay, overtime multiplier pay, and gross total for extra hours worked.",
+      "keywords": [
+        "ot pay",
+        "time and a half",
+        "double time",
+        "extra hours"
+      ],
+      "relatedSlugs": [
+        "timesheet-calculator",
+        "working-hours-calculator",
+        "hourly-rate-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "attendance-percentage-calculator",
+      "name": "Attendance Percentage Calculator",
+      "url": "https://dhiraj.app/tools/attendance-percentage-calculator",
+      "categorySlug": "productivity",
+      "secondaryCategories": [
+        "education"
+      ],
+      "shortDescription": "Track attendance % and see how many sessions you need to attend or can safely miss.",
+      "keywords": [
+        "75 percent attendance",
+        "classes to attend",
+        "bunk calculator",
+        "office attendance"
+      ],
+      "relatedSlugs": [
+        "leave-balance-calculator",
+        "marks-calculator",
+        "percentage-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "leave-balance-calculator",
+      "name": "Leave Balance Calculator",
+      "url": "https://dhiraj.app/tools/leave-balance-calculator",
+      "categorySlug": "productivity",
+      "secondaryCategories": [],
+      "shortDescription": "Estimate accrued leave, closing balance, carry-forward amount, and lapsed days.",
+      "keywords": [
+        "pto calculator",
+        "paid leave",
+        "earned leave",
+        "carry forward leave"
+      ],
+      "relatedSlugs": [
+        "writing-templates",
+        "working-days-calculator",
+        "attendance-percentage-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "work-experience-calculator",
+      "name": "Work Experience Calculator",
+      "url": "https://dhiraj.app/tools/work-experience-calculator",
+      "categorySlug": "productivity",
+      "secondaryCategories": [],
+      "shortDescription": "Total your exact work experience across multiple roles and employers with date precision.",
+      "keywords": [
+        "total experience",
+        "job tenure",
+        "years of experience",
+        "resume experience"
+      ],
+      "relatedSlugs": [
+        "writing-templates",
+        "notice-period-calculator",
+        "date-difference-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "notice-period-calculator",
+      "name": "Notice Period Calculator",
+      "url": "https://dhiraj.app/tools/notice-period-calculator",
+      "categorySlug": "productivity",
+      "secondaryCategories": [],
+      "shortDescription": "Find your last working day from your resignation date using calendar or working days.",
+      "keywords": [
+        "last working day",
+        "lwd calculator",
+        "resignation date",
+        "30 60 90 days notice"
+      ],
+      "relatedSlugs": [
+        "work-experience-calculator",
+        "working-days-calculator",
+        "salary-comparison-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "salary-increment-calculator",
+      "name": "Salary Increment Calculator",
+      "url": "https://dhiraj.app/tools/salary-increment-calculator",
+      "categorySlug": "productivity",
+      "secondaryCategories": [],
+      "shortDescription": "Calculate salary hike percentage, new annual/monthly CTC, or hike amount from an offer.",
+      "keywords": [
+        "calculate salary increment",
+        "hike percentage",
+        "appraisal calculator",
+        "raise"
+      ],
+      "relatedSlugs": [
+        "salary-comparison-calculator",
+        "percentage-calculator",
+        "compound-interest-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "salary-comparison-calculator",
+      "name": "Salary Comparison Calculator",
+      "url": "https://dhiraj.app/tools/salary-comparison-calculator",
+      "categorySlug": "productivity",
+      "secondaryCategories": [],
+      "shortDescription": "Compare two job offers side-by-side across base pay, variable bonus, perks, and hours.",
+      "keywords": [
+        "compare offers",
+        "ctc comparison",
+        "job offer calculator"
+      ],
+      "relatedSlugs": [
+        "salary-increment-calculator",
+        "hourly-rate-calculator",
+        "percentage-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "meeting-timezone-planner",
+      "name": "Meeting Time-Zone Planner",
+      "url": "https://dhiraj.app/tools/meeting-timezone-planner",
+      "categorySlug": "productivity",
+      "secondaryCategories": [],
+      "shortDescription": "Compare working hours across multiple cities at once to pick a fair meeting slot.",
+      "keywords": [
+        "global meeting time",
+        "timezone overlap",
+        "schedule international call"
+      ],
+      "relatedSlugs": [
+        "timezone-converter",
+        "world-clock",
+        "writing-templates"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "project-duration-calculator",
+      "name": "Project Duration Calculator",
+      "url": "https://dhiraj.app/tools/project-duration-calculator",
+      "categorySlug": "productivity",
+      "secondaryCategories": [],
+      "shortDescription": "Estimate total project duration, buffer days, and projected end date from tasks.",
+      "keywords": [
+        "project schedule",
+        "timeline duration",
+        "milestone planning"
+      ],
+      "relatedSlugs": [
+        "working-days-calculator",
+        "work-timeline-generator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "task-priority-matrix",
+      "name": "Task Priority Matrix",
+      "url": "https://dhiraj.app/tools/task-priority-matrix",
+      "categorySlug": "productivity",
+      "secondaryCategories": [],
+      "shortDescription": "Organize tasks into the 4 Eisenhower quadrants (Urgent/Important) stored locally.",
+      "keywords": [
+        "eisenhower matrix",
+        "prioritize tasks",
+        "do delegate schedule delete"
+      ],
+      "relatedSlugs": [
+        "daily-planner",
+        "checklists",
+        "pomodoro-timer"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Tasks are saved only in your browser's local storage (never sent to a server).",
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "pomodoro-timer",
+      "name": "Pomodoro Timer",
+      "url": "https://dhiraj.app/tools/pomodoro-timer",
+      "categorySlug": "productivity",
+      "secondaryCategories": [],
+      "shortDescription": "Customizable focus/break timer (25/5 default) with session counter and browser chime.",
+      "keywords": [
+        "focus timer",
+        "study timer",
+        "25 minute timer",
+        "deep work"
+      ],
+      "relatedSlugs": [
+        "stopwatch",
+        "daily-planner",
+        "study-timetable"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": false,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "daily-planner",
+      "name": "Printable Planner (Daily / Weekly / Monthly)",
+      "url": "https://dhiraj.app/tools/daily-planner",
+      "categorySlug": "productivity",
+      "secondaryCategories": [],
+      "shortDescription": "Simple printable daily planner with top priorities, time blocks, and notes stored locally.",
+      "keywords": [
+        "day planner",
+        "to-do list",
+        "schedule today"
+      ],
+      "relatedSlugs": [
+        "task-priority-matrix"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": "Saved only in your browser's local storage.",
+      "disclaimer": null,
+      "featured": false,
+      "printable": true,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "work-timeline-generator",
+      "name": "Work Timeline Generator",
+      "url": "https://dhiraj.app/tools/work-timeline-generator",
+      "categorySlug": "productivity",
+      "secondaryCategories": [],
+      "shortDescription": "Create a visual, printable milestone timeline with start/end dates and owners.",
+      "keywords": [
+        "project roadmap",
+        "gantt summary",
+        "milestone chart"
+      ],
+      "relatedSlugs": [
+        "project-duration-calculator",
+        "working-days-calculator"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": false,
+      "printable": true,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    },
+    {
+      "slug": "writing-templates",
+      "name": "Writing & Document Templates",
+      "url": "https://dhiraj.app/tools/writing-templates",
+      "categorySlug": "writing",
+      "secondaryCategories": [
+        "productivity",
+        "education"
+      ],
+      "shortDescription": "Interactive templates for emails, leave requests, meeting agendas/minutes, cover letters, bios, lesson plans, and exam headers — live-filled with your details.",
+      "keywords": [
+        "email templates",
+        "leave application",
+        "meeting agenda",
+        "meeting minutes",
+        "cover letter",
+        "resume template",
+        "thank you note",
+        "lesson plan",
+        "question paper template",
+        "bio generator"
+      ],
+      "relatedSlugs": [
+        "word-counter",
+        "text-cleanup",
+        "daily-planner"
+      ],
+      "examples": [],
+      "instructions": [],
+      "faqs": [],
+      "privacyNote": null,
+      "disclaimer": null,
+      "featured": true,
+      "printable": true,
+      "badge": null,
+      "supportedLanguages": [
+        "en"
+      ],
+      "availabilityStatus": "active"
+    }
+  ]
+}

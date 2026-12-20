@@ -1,0 +1,68 @@
+{
+  "name": "dhiraj-blog",
+  "version": "1.0.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "description": "Dhiraj.blog — Simple Digital Life. AI-assisted evergreen knowledge hub and companion platform for Dhiraj.app.",
+  "engines": {
+    "node": ">=24.24.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx src/db/migrate.ts",
+    "db:seed": "tsx src/db/seed.ts",
+    "db:create-admin": "tsx src/scripts/create-admin.ts",
+    "cron:run": "tsx src/scripts/run-cron.ts",
+    "tools:sync": "tsx src/scripts/sync-tools.ts",
+    "content:check": "tsx src/scripts/validate-content.ts",
+    "content:map": "tsx src/scripts/validate-content.ts --write-map",
+    "preflight": "tsx src/scripts/preflight.ts",
+    "backup:local": "tsx src/scripts/backup-data.ts backup",
+    "smoke": "node scripts/smoke-test.mjs",
+    "test:audit": "npm audit --omit=dev --audit-level=high",
+    "verify": "npm run typecheck && npm run lint && npm run test && npm run build"
+  },
+  "overrides": {
+    "@esbuild-kit/core-utils": {
+      "esbuild": "^0.25.12"
+    }
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "diff": "^8.0.2",
+    "drizzle-orm": "^0.45.2",
+    "lucide-react": "^1.93.0",
+    "mysql2": "^3.27.0",
+    "next": "^16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "tailwind-merge": "^3.3.1",
+    "tsx": "^4.21.0",
+    "zod": "^4.1.11"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.13",
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "drizzle-kit": "^0.31.10",
+    "eslint": "^9.35.0",
+    "eslint-config-next": "^16.5.3",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.1.13",
+    "typescript": "^5.9.2",
+    "vitest": "^5.1.2"
+  }
+}

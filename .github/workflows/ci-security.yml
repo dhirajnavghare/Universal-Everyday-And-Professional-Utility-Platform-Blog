@@ -1,0 +1,115 @@
+name: CI & Security
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  schedule:
+    - cron: "0 3 * * 1" # Weekly Monday 03:00 UTC security check
+
+permissions:
+  contents: read
+
+jobs:
+  quality-and-build:
+    name: Quality, Tests & Build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24 LTS (patched)
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24.24.0"
+          cache: "npm"
+
+      - name: Install dependencies cleanly
+        run: npm ci
+
+      - name: Run preflight artifact & config check
+        run: npm run preflight
+
+      - name: TypeScript typecheck
+        run: npm run typecheck
+
+      - name: Run content ecosystem integrity & 85-tool coverage check
+        run: npm run content:check
+
+      - name: ESLint
+        run: npm run lint
+
+      - name: Unit, integration & security regression tests
+        run: npm run test
+
+      - name: Production Next.js build
+        run: npm run build
+        env:
+          NEXT_PUBLIC_SITE_URL: "https://dhiraj.blog"
+          NEXT_PUBLIC_APP_URL: "https://dhiraj.app"
+
+  dependency-audit:
+    name: Dependency Security Audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24 LTS (patched)
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24.24.0"
+          cache: "npm"
+
+      - name: Install dependencies cleanly
+        run: npm ci
+
+      - name: Audit production dependencies (fail on high/critical)
+        run: npm audit --omit=dev --audit-level=high
+
+      - name: Audit full dependency tree (fail on critical)
+        run: npm audit --audit-level=critical
+
+      - name: Print full audit report (informational)
+        if: always()
+        run: npm audit || true
+
+  secret-scan:
+    name: Secret Scanning (Gitleaks)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository with full history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Run Gitleaks
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLEAKS_CONFIG: .gitleaks.toml
+
+  codeql:
+    name: CodeQL SAST (JavaScript / TypeScript)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      actions: read
+      contents: read
+      security-events: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@v3
+        with:
+          languages: javascript-typescript
+          queries: security-and-quality
+
+      - name: Perform CodeQL Analysis
+        uses: github/codeql-action/analyze@v3

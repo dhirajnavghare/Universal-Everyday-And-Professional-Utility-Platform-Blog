@@ -1,0 +1,12 @@
+# Known Issues, Conditions & Limitations
+
+1. **Local Node.js runtime (`v26.13.0`) advisory:** Affected by `CVE-2026-143945` (fixed in `26.15.1`). Production `.nvmrc` and `package.json` `engines` pin **`>=24.24.0`** LTS (unaffected). Ensure Hostinger hPanel uses Node `24.24.0+` LTS or `26.15.1+`.
+2. **External Hostinger MySQL not yet provisioned in this workspace:** Local verification used the durable file repository fallback; `drizzle/0000_init.sql` (22 tables, 17 indexes), `mysql2` pooling, and `mysqldump` commands are ready, and live MySQL migration + restore drill remain mandatory pre-launch conditions.
+3. **No visual Playwright browser E2E or external scanner binaries (`gitleaks`, `osv-scanner`, `semgrep`) locally:** GitHub Actions (`.github/workflows/ci-security.yml`) runs Gitleaks, CodeQL, `npm audit`, `preflight`, `content:check`, tests, and build in CI; visual mobile/desktop QA on a real browser is recommended post-staging deploy.
+4. **Live Gemini API generation not invoked locally:** `GEMINI_API_KEY` is intentionally unset here; Gemini REST provider runs cleanly in safe dry-run mode and passed mocked integration tests (incl. header key passing, pause switch, budget block, and key redaction).
+5. **In-memory rate limiter:** Per-process sliding window suits single-instance Hostinger Premium Node hosting. Add CDN/WAF rate limiting before scaling to multiple concurrent instances.
+6. **Child RSS measurement caveat:** During the latest 200-request load test, `ps` measured the `npx` parent process (`84 MB`); prior direct `next-server` RSS baseline was `369.7 MB` (22-guide build). Verify real worker RSS in Hostinger hPanel under live traffic.
+7. **Reciprocal links in sibling `dhiraj.app` repo:** `data/tool-guide-map.json` (85/85 verified mappings) is generated and ready in this repository; `dhiraj.app` itself was intentionally left unmodified pending user approval to edit the sibling repo.
+8. **Hindi draft unpublished:** `hindi-digital-safety-starter` remains in `EDITOR_REVIEW` awaiting native Hindi human editorial review.
+9. **Composite MySQL index for future scale:** Single-column indexes handle 100–5,000 rows effortlessly; add a composite `(status, updated_at)` index on `articles` in a future migration once the corpus grows significantly.
+10. **Internal originality check scope:** Measures 5-word shingle similarity solely against first-party Dhiraj.blog articles — not proof of legal copyright compliance.

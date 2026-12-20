@@ -1,0 +1,8 @@
+.next/
+node_modules/
+.local-data/
+coverage/
+package-lock.json
+drizzle/meta/
+data/dhiraj-app-catalogue.snapshot.json
+AGENTS.md
