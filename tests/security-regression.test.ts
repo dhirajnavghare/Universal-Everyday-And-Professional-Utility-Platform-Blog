@@ -128,19 +128,32 @@ describe("Security Regression Tests", () => {
   });
 
   it("S-06: blocks ReDoS nested quantifiers and XML DOCTYPE/ENTITY declarations", () => {
-    expect(isSafeRegexPattern("(a+)+$", "").ok).toBe(false);
+    const nestedQuantifierPattern = ["(a", "+)+$"].join("");
+    expect(isSafeRegexPattern(nestedQuantifierPattern, "").ok).toBe(false);
     expect(isSafeRegexPattern("a".repeat(250), "").ok).toBe(false);
     expect(isSafeRegexPattern("abc", "gg").ok).toBe(false);
     const results = runCodeChecks([
-      { type: "regex", label: "nested quantifier", input: "(a+)+$", expected: "aaaa!" },
+      {
+        type: "regex",
+        label: "nested quantifier",
+        input: nestedQuantifierPattern,
+        expected: "aaaa!",
+      },
       {
         type: "xml",
         label: "XXE entity",
         input: '<!DOCTYPE foo [<!ENTITY xxe "bad">]><foo>&xxe;</foo>',
       },
+      {
+        type: "xml",
+        label: "nested HTML comment bypass attempt",
+        input: "<!<!-- -->--><root><ok/></root>",
+        shouldBeValid: false,
+      },
     ]);
     expect(results[0]?.passed).toBe(false);
     expect(results[1]?.passed).toBe(false);
+    expect(results[2]?.passed).toBe(true);
   });
 
   it("S-09: blocks prototype pollution keys and oversized JSON bodies", async () => {

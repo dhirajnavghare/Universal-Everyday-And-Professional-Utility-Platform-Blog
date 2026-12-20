@@ -171,12 +171,14 @@ export class FileBlogRepository implements BlogRepository {
     if (this.batchDepth > 0 && this.batchDb) {
       return this.batchDb;
     }
+    let fh: fs.FileHandle | null = null;
     try {
-      const stat = await fs.stat(this.filePath);
+      fh = await fs.open(this.filePath, "r");
+      const stat = await fh.stat();
       if (this.cache && this.cache.mtimeMs === stat.mtimeMs && this.cache.size === stat.size) {
         return this.cache.db;
       }
-      const raw = await fs.readFile(this.filePath, "utf8");
+      const raw = await fh.readFile("utf8");
       const parsed = JSON.parse(raw) as Partial<FileDbShape>;
       if (hasPrototypePollutionKey(parsed)) {
         throw new Error("Refusing to load JSON store containing forbidden keys.");
@@ -187,6 +189,8 @@ export class FileBlogRepository implements BlogRepository {
     } catch {
       this.cache = null;
       return emptyDb();
+    } finally {
+      await fh?.close().catch(() => undefined);
     }
   }
 
